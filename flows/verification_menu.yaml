@@ -1,0 +1,21 @@
+appId: com.duckduckgo.mobile.android
+---
+- launchApp:
+    clearState: false
+
+- tapOn:
+    id: "com.duckduckgo.mobile.android:id/browserMenuImageView"
+- assertVisible: New Tab
+- assertVisible: Duck.ai
+- assertVisible: Share
+- assertVisible: Add Bookmark
+- assertVisible: Bookmarks
+- assertVisible: Fireproof This Site
+- assertVisible: Desktop Site
+- assertVisible: Find in Page
+- assertVisible: Print Page
+- assertVisible: Disable Privacy Protection
+- assertVisible: Report Broken Site
+- assertVisible: Passwords
+- assertVisible: Downloads
+- assertVisible: Settings

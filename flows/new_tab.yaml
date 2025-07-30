@@ -1,0 +1,16 @@
+appId: com.duckduckgo.mobile.android
+---
+- launchApp:
+    clearState: false
+
+- tapOn:
+    id: "com.duckduckgo.mobile.android:id/tabCount"
+- assertVisible: 1 Tab
+- tapOn: New Tab
+
+- tapOn:
+    id: "com.duckduckgo.mobile.android:id/omnibarTextInput"
+- inputText: "https://youtube.com"
+- pressKey: Enter
+
+- assertVisible: Youtube

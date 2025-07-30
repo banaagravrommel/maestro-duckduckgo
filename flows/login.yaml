@@ -1,0 +1,23 @@
+appId: com.duckduckgo.mobile.android
+---
+- launchApp:
+    clearState: true
+
+- assertVisible: Let's do it!
+- tapOn: Let's do it!
+
+- assertVisible: Protections activated!
+- tapOn: Choose Your Browser
+
+- assertVisible: Set As Default Browser
+- assertVisible: Maybe Later
+- tapOn: Maybe Later
+
+- assertVisible: Try a search!
+- tapOn: mighty ducks cast
+
+- assertVisible: Got it!
+- tapOn: Got it!
+
+- assertVisible: Next, try visiting a site!
+- tapOn: espn.com

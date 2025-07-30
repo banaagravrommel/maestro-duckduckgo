@@ -1,0 +1,23 @@
+appId: com.duckduckgo.mobile.android
+---
+- launchApp:
+    clearState: false
+
+
+- tapOn:
+    id: "com.duckduckgo.mobile.android:id/omnibarTextInput"
+- inputText: "https://google.com"
+- pressKey: Enter
+- assertVisible: Google
+
+
+- tapOn:
+    id: "com.duckduckgo.mobile.android:id/fireIconMenu"
+- tapOn:
+    id: "com.duckduckgo.mobile.android:id/item_container"
+    index: 0
+
+- assertVisible: "Search"
+- assertVisible: "DuckDuckGo got a refresh!"
+- assertVisible: "New icons, fresh styles, and the same world-class protection."
+- assertVisible: "Share Feedback"

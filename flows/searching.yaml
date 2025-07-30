@@ -1,0 +1,13 @@
+appId: com.duckduckgo.mobile.android
+---
+- launchApp:
+    clearState: false
+
+
+- tapOn:
+    id: "com.duckduckgo.mobile.android:id/omnibarTextInput"
+- inputText: "https://google.com"
+- pressKey: Enter
+- assertVisible: Google
+
+
